@@ -1,3 +1,6 @@
+> ⚠️ This repo is a starting point, not a solution. 
+> You will get stuck. That's the point. Google is your best friend.
+
 # Personal Finance Dashboard
 
 > Connect to a mock bank API and visualize spending patterns, budgets and financial trends in real time.
